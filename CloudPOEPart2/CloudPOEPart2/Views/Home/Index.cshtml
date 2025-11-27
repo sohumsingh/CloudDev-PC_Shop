@@ -1,0 +1,318 @@
+﻿@{
+    ViewData["Title"] = "Home - ABC PC Shop";
+}
+
+
+
+
+<style>
+    body {
+        background-image: url('/images/pexels-gabriel-peter-219375-696644.jpg');
+        background-size: cover;
+        background-position: center;
+        color: #333;
+    }
+
+    .hero {
+        background-color: black;
+        color: #fff;
+    }
+
+        .hero .overlay {
+            background-color: rgba(0, 0, 0, 0.4);
+            padding: 80px 0;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+        }
+
+    .btn-primary {
+        background-color: #0056b3;
+        border-color: #0056b3;
+    }
+
+
+    .card {
+        border: 1px solid #007bff;
+        border-radius: 0.5rem;
+    }
+
+    .card-body {
+        background-color: #f8f9fa;
+    }
+
+
+
+    .footer a {
+        color: #f8f9fa;
+    }
+
+        .footer a:hover {
+            color: #e0e0e0;
+        }
+</style>
+
+<div class="container-fluid p-0">
+    <!-- Hero Section -->
+    <section class="hero text-white text-center py-5">
+        <div class="overlay">
+            <h1 class="display-4">Welcome to ABC PC Shop</h1>
+            <p class="lead">Find component upgrade kits and peripherals</p>
+            <a href="#features" class="btn btn-primary btn-lg mt-4">Browse</a>
+        </div>
+    </section>
+
+    <style>
+        body {
+            font-family: Calibri, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background-color: teal;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        nav {
+            background-color: darkgray;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+            nav a {
+                color: white;
+                margin: 0 15px;
+                text-decoration: none;
+                font-size: 18px;
+            }
+
+                nav a:hover {
+                    text-decoration: underline;
+                }
+
+        .hero {
+            background-image: url('https://placekitten.com/1200/400');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+            .hero h1 {
+                font-size: 50px;
+                margin: 0;
+                background-color: rgba(0, 0, 0, 0.6);
+                padding: 20px;
+                border-radius: 10px;
+            }
+
+        .container {
+            padding: 40px 20px;
+        }
+
+        h2 {
+            font-size: 28px;
+            color: teal;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .categories, .products {
+            display: flex;
+            justify-content: space-around;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+
+        .category, .product {
+            background-color: white;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 20px;
+            text-align: center;
+            width: 30%;
+            transition: transform 0.3s;
+            box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
+        }
+
+            .category img, .product img {
+                max-width: 100%;
+                border-radius: 5px;
+                margin-bottom: 15px;
+            }
+
+            .category:hover, .product:hover {
+                transform: scale(1.05);
+            }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+            footer a {
+                color: white;
+                margin: 0 10px;
+                text-decoration: none;
+            }
+
+                footer a:hover {
+                    text-decoration: underline;
+                }
+    </style>
+
+    <div class="container">
+        <section id="categories">
+            <h2>Hardware Categories</h2>
+            <div class="categories">
+                <div class="category">
+                    <img src="https://st10257909.blob.core.windows.net/products/cpu.jpg" alt="Processors">
+                    <h3>Processors</h3>
+                    <p>Intel/AMD</p>
+                </div>
+                <div class="category">
+                    <img src="https://st10257909.blob.core.windows.net/products/gpu.jpg" alt="Graphics Cards">
+                    <h3>Graphics Cards</h3>
+                    <p>Nvidia, Radeon, Intel</p>
+                </div>
+                <div class="category">
+                    <img src="https://st10257909.blob.core.windows.net/products/ram.jpg" alt="RAM">
+                    <h3>RAM</h3>
+                    <p>Corsair, Crucial, Gigabyte</p>
+                </div>
+            </div>
+        </section>
+        <section id="products">
+            <h2>Featured Peripherals</h2>
+            <div class="products">
+                <div class="product">
+                    <img src="https://st10257909.blob.core.windows.net/products/razer%20blackwidow%20mini%20v3.jpg" alt="Keyboards">
+                    <h3>Razer Blackwidow Mini v3</h3>
+                    <p>R1200.00</p>
+                </div>
+                <div class="product">
+                    <img src="https://st10257909.blob.core.windows.net/products/razer%20deathadder%20essential.jpg" alt="Mouse">
+                    <h3>Razer Deathadder Essential</h3>
+                    <p>R349.99</p>
+                </div>
+                <div class="product">
+                    <img src="https://st10257909.blob.core.windows.net/products/razer%20craken%20x%20lite.jpg" alt="Headset">
+                    <h3>Razer Craken X Lite</h3>
+                    <p>R499.99</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-person-circle display-4 text-primary"></i>
+                            </div>
+                            <h5 class="card-title">Manage Customers</h5>
+                            <p class="card-text">Add, view, and manage customer profiles.</p>
+                            <a href="@Url.Action("Index", "Customer")" class="btn btn-outline-primary">Go to Customers</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-box-seam display-4 text-success"></i>
+                            </div>
+                            <h5 class="card-title">Manage Products</h5>
+                            <p class="card-text">Add, view, and manage product information.</p>
+                            <a href="@Url.Action("Index", "Product")" class="btn btn-outline-success">Go to Products</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-image display-4 text-info"></i>
+                            </div>
+                            <h5 class="card-title">View Images</h5>
+                            <p class="card-text">Upload, view, and manage images.</p>
+                            <a href="@Url.Action("List", "Blob")" class="btn btn-outline-info">Go to Images</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row text-center">
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-file-earmark-text display-4 text-warning"></i>
+                            </div>
+                            <h5 class="card-title">Manage Files</h5>
+                            <p class="card-text">Upload, view, and manage files.</p>
+                            <a href="@Url.Action("Index", "File")" class="btn btn-outline-warning">Go to Files</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <i class="bi bi-cart-check display-4 text-danger"></i>
+                            </div>
+                            <h5 class="card-title">Manage Orders</h5>
+                            <p class="card-text">Process and manage order queues.</p>
+                            <a href="@Url.Action("Index", "Queue")" class="btn btn-outline-danger">Go to Orders</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!-- Footer -->
+    <footer class="footer py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <h5>ABC PC Shop</h5>
+                    <p>© @DateTime.Now.Year ABC PC Shop. All rights reserved.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+</div>

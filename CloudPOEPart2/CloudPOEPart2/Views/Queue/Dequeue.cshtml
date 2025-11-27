@@ -1,0 +1,37 @@
+﻿@model Azure.Storage.Queues.Models.QueueMessage[]
+
+@{
+    ViewData["Title"] = "Dequeued Messages";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+
+<h2 style="color: black; text-align: center;">Dequeued Messages</h2>
+
+<table class="table mt-4">
+    <thead>
+        <tr>
+            <th style="color: black">Message</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Any())
+        {
+            @foreach (var message in Model)
+            {
+                // Assuming the message is stored as plain text
+                string messageText = message.MessageText.Replace("{\"message\":\"", "").Replace("\"}", ""); // Strip JSON formatting if necessary
+                <tr>
+                    <td style="color: whitesmoke;">@messageText</td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td style="color: black;">No messages found.</td>
+            </tr>
+        }
+    </tbody>
+</table>

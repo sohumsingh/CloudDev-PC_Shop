@@ -1,0 +1,164 @@
+﻿@{
+    ViewData["Title"] = "File Storage";
+    var files = Model as List<string>;
+}
+
+<style>
+    body {
+        background-image: url('@Url.Content("~/images/pexels-scottwebb-2117937.jpg")');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        font-family: Arial, sans-serif;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+
+    .file-storage-container {
+        padding-top: 20px; /* Adjust to provide spacing from navbar */
+    }
+
+    .file-storage-content {
+        max-width: 800px;
+        margin: 50px auto;
+        background-color: lightgray;
+        padding: 30px;
+        border-radius: 10px;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    }
+
+        .file-storage-content h2 {
+            color: #4A90E2;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .file-storage-content .form-label {
+            font-weight: bold;
+            color: #4A90E2;
+        }
+
+        .file-storage-content .form-control {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 10px;
+            width: 100%;
+        }
+
+        .file-storage-content .btn-primary {
+            background-color: #4A90E2;
+            border-color: #4A90E2;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+            .file-storage-content .btn-primary:hover {
+                background-color: #357ABD;
+            }
+
+        .file-storage-content h3 {
+            color: #333;
+            margin-top: 40px;
+            text-align: center;
+        }
+
+        .file-storage-content ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+            .file-storage-content ul li {
+                background-color: #E8F0FE;
+                margin-bottom: 10px;
+                padding: 15px;
+                border-radius: 5px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+
+                .file-storage-content ul li a.btn-secondary {
+                    background-color: #4A90E2;
+                    border-color: #4A90E2;
+                    color: #fff;
+                    padding: 5px 10px;
+                    border-radius: 5px;
+                    text-decoration: none;
+                    transition: background-color 0.3s ease;
+                }
+
+                    .file-storage-content ul li a.btn-secondary:hover {
+                        background-color: #357ABD;
+                    }
+
+        .file-storage-content .no-files {
+            color: #999;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+    .alert {
+        margin-top: 20px;
+        padding: 15px;
+        border-radius: 5px;
+    }
+
+    .alert-success {
+        background-color: #d4edda;
+        color: #155724;
+    }
+
+    .alert-danger {
+        background-color: #f8d7da;
+        color: #721c24;
+    }
+</style>
+
+<div class="file-storage-container">
+    <div class="file-storage-content">
+        <h2 style="color: black; text-align: center;">File Functionality</h2>
+
+        @if (TempData["SuccessMessage"] != null)
+        {
+            <div class="alert alert-success">
+                @TempData["SuccessMessage"]
+            </div>
+        }
+
+        @if (TempData["ErrorMessage"] != null)
+        {
+            <div class="alert alert-danger">
+                @TempData["ErrorMessage"]
+            </div>
+        }
+
+        <form asp-action="Upload" method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label for="file" class="form-label">Upload Document</label>
+                <input type="file" id="file" name="file" class="form-control" />
+            </div>
+            <button type="submit" class="btn btn-primary">Upload</button>
+        </form>
+
+        <h3>Available Files</h3>
+        <ul>
+            @if (files != null && files.Count > 0)
+            {
+                foreach (var file in files)
+                {
+                    <li>
+                        @file
+                        <a asp-action="Download" asp-route-fileName="@file" class="btn btn-secondary">Download</a>
+                    </li>
+                }
+            }
+            else
+            {
+                <li class="no-files">No files available.</li>
+            }
+        </ul>
+    </div>
+</div>

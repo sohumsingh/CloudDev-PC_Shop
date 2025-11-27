@@ -1,0 +1,42 @@
+﻿@model Dictionary<string, string>
+
+@{
+    ViewData["Title"] = "Blob List";
+}
+
+<style>
+    body {
+        background-image: url('@Url.Content("~/images/pexels-scottwebb-2117937.jpg")');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        font-family: Arial, sans-serif;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+</style>
+
+<h2 style="color:whitesmoke">Blob List</h2>
+
+@if (Model.Count > 0)
+{
+    <div class="row">
+        @foreach (var blob in Model)
+        {
+            <div class="col-md-3 mb-3">
+                <div class="card">
+                    <img src="@blob.Value" class="card-img-top" alt="@blob.Key" style="width: 100%; height: auto;" />
+                    <div class="card-body">
+                        <h5 class="card-title">@blob.Key</h5>
+                        <a asp-action="Download" asp-route-fileName="@blob.Key" class="btn btn-info">Download</a>
+                    </div>
+                </div>
+            </div>
+        }
+    </div>
+}
+else
+{
+    <p style="color:whitesmoke">No blobs found.</p>
+}

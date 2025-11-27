@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CloudPOEPart2.props" />
+</Project>

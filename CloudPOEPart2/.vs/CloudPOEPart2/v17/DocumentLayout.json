@@ -1,0 +1,565 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\migrations\\20241110201327_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\migrations\\20241110201327_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\models\\productinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\models\\productinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\models\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\models\\customerprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\services\\azureblobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\services\\azureblobservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\models\\orderqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\models\\orderqueue.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\models\\filerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\models\\filerecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\queuecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\filecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\filecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\blobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\blobcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\services\\azuretableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\services\\azuretableservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\services\\azurequeueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\services\\azurequeueservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\services\\azurefileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\services\\azurefileservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\queue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\queue\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\queue\\dequeue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\queue\\dequeue.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\blob\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\blob\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\blob\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\blob\\list.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\file\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\file\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|c:\\users\\sohum\\downloads\\setup cv\\repos\\cldv6212-poe-sohum-singh-main\\cldv6212-poe-sohum-singh-main\\cloudpoepart2\\cloudpoepart2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D50C5683-7B57-4AE4-9DB9-51BAE11429DF}|CloudPOEPart2\\CloudPOEPart2.csproj|solutionrelative:cloudpoepart2\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7690711:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T20:19:53.841Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderQueue.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\OrderQueue.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Models\\OrderQueue.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\OrderQueue.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Models\\OrderQueue.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T19:49:30.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileRecord.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\FileRecord.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Models\\FileRecord.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\FileRecord.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Models\\FileRecord.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T19:49:04.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\ProductController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:33:45.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T12:43:27.604Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\HomeController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:30:43.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AzureBlobService.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureBlobService.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Services\\AzureBlobService.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureBlobService.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Services\\AzureBlobService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAEoAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:43:59.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Models\\ErrorViewModel.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:42:53.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\appsettings.json",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\appsettings.json",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\appsettings.json",
+              "RelativeToolTip": "CloudPOEPart2\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-10-01T10:56:42.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "20241110201327_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Migrations\\20241110201327_InitialCreate.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Migrations\\20241110201327_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Migrations\\20241110201327_InitialCreate.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Migrations\\20241110201327_InitialCreate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-10T20:13:27.664Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QueueController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\QueueController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\QueueController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\QueueController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\QueueController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAuwDYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:34:25.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CustomerProfile.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\CustomerProfile.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Models\\CustomerProfile.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\CustomerProfile.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Models\\CustomerProfile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:42:21.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductInfo.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\ProductInfo.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Models\\ProductInfo.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Models\\ProductInfo.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Models\\ProductInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:43:33.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FileController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\FileController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\FileController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\FileController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\FileController.cs",
+              "ViewState": "AQIAAAcAAAAAAAAAAAA8wDoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:33:14.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlobController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\BlobController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\BlobController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\BlobController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\BlobController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:31:43.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AzureQueueService.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureQueueService.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Services\\AzureQueueService.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureQueueService.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Services\\AzureQueueService.cs",
+              "ViewState": "AQIAACoAAAAAAAAAAAAAACwAAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:45:01.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AzureFileService.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureFileService.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Services\\AzureFileService.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureFileService.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Services\\AzureFileService.cs",
+              "ViewState": "AQIAABgAAAAAAAAAAAAowD4AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:44:32.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AzureTableService.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureTableService.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Services\\AzureTableService.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Services\\AzureTableService.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Services\\AzureTableService.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAAAC0AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:45:24.297Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Controllers\\CustomerController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:32:26.223Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Program.cs",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Program.cs",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Program.cs",
+              "RelativeToolTip": "CloudPOEPart2\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-10-01T10:58:15.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAL0AAAAAAAAAAAAAADkBAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:52:19.476Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Queue\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Queue\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Queue\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Queue\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:53:12.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Dequeue.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Queue\\Dequeue.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Queue\\Dequeue.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Queue\\Dequeue.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Queue\\Dequeue.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-10T12:48:03.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\appsettings.Development.json",
+              "RelativeToolTip": "CloudPOEPart2\\appsettings.Development.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-11-10T12:47:59.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-10T12:47:58.76Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-11-10T12:47:57.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACoAAAAkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T11:27:41.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Blob\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Blob\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Blob\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Blob\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:50:59.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "List.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Blob\\List.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Blob\\List.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Blob\\List.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Blob\\List.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:51:22.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Customer\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:51:45.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\File\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\File\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\File\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\File\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:52:07.27Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "CloudPOEPart2\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sohum\\Downloads\\setup cv\\repos\\cldv6212-poe-Sohum-Singh-main\\cldv6212-poe-Sohum-Singh-main\\CloudPOEPart2\\CloudPOEPart2\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "CloudPOEPart2\\Views\\Product\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAaAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-10-01T10:52:48.618Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

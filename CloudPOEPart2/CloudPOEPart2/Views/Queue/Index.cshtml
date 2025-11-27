@@ -1,0 +1,37 @@
+﻿@{
+    ViewData["Title"] = "Queue Storage";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<style>
+    body {
+        background-image: url('@Url.Content("~/images/pexels-scottwebb-2117937.jpg")');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-attachment: fixed;
+        font-family: Arial, sans-serif;
+    }
+</style>
+
+<h2 style="color: black; text-align: center;">Queue Functionality</h2>
+
+@if (!string.IsNullOrEmpty(ViewBag.SuccessMessage))
+{
+    <div class="alert alert-success">@ViewBag.SuccessMessage</div>
+}
+
+@if (!string.IsNullOrEmpty(ViewBag.ErrorMessage))
+{
+    <div class="alert alert-danger">@ViewBag.ErrorMessage</div>
+}
+
+<form asp-action="Enqueue" method="post">
+    <div class="mb-3">
+        <label for="message" class="form-label">Queue Message</label>
+        <input type="text" id="message" name="message" class="form-control" placeholder="Enter message" />
+    </div>
+    <button type="submit" class="btn btn-primary">Enqueue</button>
+</form>
+
+<a href="@Url.Action("Dequeue")" class="btn btn-secondary mt-3">View Messages</a>
